@@ -1,0 +1,9 @@
+streamlit
+langchain-groq
+beautifulsoup4
+lxml
+plotly
+requests
+python-dotenv
+pandas
+reportlab
